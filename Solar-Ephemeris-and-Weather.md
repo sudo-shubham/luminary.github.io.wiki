@@ -23,3 +23,8 @@ When precipitation is forecast (`isRain`, probability $\ge 35\%$, or $> 0.4\text
 
 ## 5. 1-Click Calendar Shoot Export (`.ics`)
 Click **Add to Calendar** in the Solar Ephemeris card to download an RFC 5545 `.ics` invite containing exact UTC start/end times, GPS coordinates (`GEO`), Sun azimuth, Afterglow score, weather summary, gear, and recommended exposure settings.
+
+## 6. 24-Hour Hourly Sky & Rain Timeline
+Directly below the Afterglow Forecast, Luminary renders an interactive **24H SKY & RAIN** bar strip for the selected day (Today or Tomorrow `+1d`):
+- **Color-coded bars**: Clear (`emerald`), Mixed/Cloudy (`amber`/`slate`), Rain risk (`sky`), with amber dots marking **Golden & Blue Hour** windows.
+- **Tap any hour bar** to jump the Solar Arc and exposure engine to that exact hour (`00:00–23:00`) so you can scout the clearest window of the day.
